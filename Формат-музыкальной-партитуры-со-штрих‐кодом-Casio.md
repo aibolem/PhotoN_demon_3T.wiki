@@ -49,7 +49,7 @@ Header / Заголовок
 Тип данных / Data type
 Тип данных ₽円б₾ы [nybbles, рубцы, руб©I ₽¥б₾ი ი искяжение символ. ||||||| выброса Æнергии [Квазар](https://ru.wikipedia.org/wiki/%D0%9A%D0%B2%D0%B0%D0%B7%D0%B0%D1%80) **[⚠OBS](https://en.wikipedia.org/wiki/Bravais_lattice)**  [⚠ MixA](https://en.wikipedia.org/wiki/Quasicrystal) ej med Э€нергией а то последствия могут быть [не обратимы](https://sv.wikipedia.org/wiki/Svart_h%C3%A5l) ... парой желание рассказать вам всё и подробно увликает меня на разные пойски и оставленнэ файлы мойх рутс в просторах нашего SPACE. после какйх иногда забываю главное, но не сегодня! нашёл и 📘 📙 книгА Ö₽€N bök ⬜ ⬛ квÅД [wertise] данную как разъяснение для близких Л. ТОРАДЗЕ, для которого видимо я также близок как и БАП₽Ä ... Лео ...] ₽уб©ы баркод значением 0 присутствует только в первой строке раздела.
 
-8 = данные шага / Pitch data / Ångströmsteg [Angstrom Step; Angstep Article в процессе создания на ДРо Нннкн] 
+8 = данные шага / Pitch data / [Ångströmsteg](https://sv.wikipedia.org/wiki/Anv%C3%A4ndare:Angsstep) [Angstrom Step; Angstep Article в процессе создания на ДРо Нннкн] 
 4 = данные длины data 
 2 = данные акордов chords
 
