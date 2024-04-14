@@ -2,6 +2,7 @@
 <body>
 <!--StartFragment-->
 
+
 aa | ab | ac | ad | ae | af | ag | ah | ai | aj | ak | al | am | an | ao | ap | aq | ar | as | at | au | av | aw | ax | ay | az
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 ba | bb | bc | bd | be | bf | bg | bh | bi | bj | bk | bl | bm | bn | bo | bp | bq | br | bs | bt | bu | bv | bw | bx | by | bz
@@ -38,6 +39,7 @@ za | zb | zc | zd | ze | zf | zg | zh | zi | zj | zk | zl | zm | zn | zo | zp | 
 
 </body>
 </html>Decoding table of ISO 639 alpha-2 codes (set 1)
+
 
 [aa](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes#aa)	[ab](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes#ab)	ac	ad	[ae](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes#ae)	[af](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes#af)	ag	ah	ai	aj	[ak](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes#ak)	al	[am](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes#am)	[an](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes#an)	ao	ap	aq	[ar](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes#ar)	[as](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes#as)	at	au	[av](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes#av)	aw	ax	[ay](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes#ay)	[az](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes#az)
 [ba](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes#ba)	bb	bc	bd	[be](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes#be)	bf	[bg](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes#bg)	[bh](https://en.wikipedia.org/wiki/Bihari_languages)	[bi](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes#bi)	bj	bk	bl	[bm](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes#bm)	[bn](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes#bn)	[bo](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes#bo)	bp	bq	[br](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes#br)	[bs](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes#bs)	bt	bu	bv	bw	bx	by	bz
