@@ -1,5 +1,10 @@
-[Welcome to the PhotoN_demon_3T wiki!
+[Welcome to the PhotoN_demon_3T program relase wiki!
 ](https://github.com/aibolem/PhotoN_demon_3T/wiki/)
+
+[version to download
+](https://github.com/aibolem/PhotoN_demon_3T/releases/tag/PhotoDemon-nightly)
+
+NEXT ABOUT COLOR 1 SPECTRUM: https://aibolem.github.io/PhotoN_demon_3T/rgbakelvin.html
 
  Blackbody color datafile (bbr_color.txt)
   
@@ -44,6 +49,7 @@
 
 ![image](https://github.com/aibolem/PhotoN_demon_3T/assets/102619282/369145d4-7904-4fb9-bc9d-5bd667c55cab)
 
+# PhotoN_demon_3T progamm view
 
 ![image](https://github.com/aibolem/PhotoN_demon_3T/assets/102619282/cdac4301-f0f8-4faf-bf0d-bb2a98ace92d)
 
