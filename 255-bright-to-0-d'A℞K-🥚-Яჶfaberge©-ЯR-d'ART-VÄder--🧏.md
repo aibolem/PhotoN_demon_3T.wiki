@@ -1,5 +1,8 @@
 137 light intensivity
 255 ms frame update intensivity
+
+https://github.com/barionleg/jQuery-Webcam-Light-Sensor/
+
 ![image](https://github.com/barionleg/jQuery-Webcam-Light-Sensor/assets/102619282/3bcb7ed7-9d85-4616-8089-6bb435e5bba0)
 
 101 
