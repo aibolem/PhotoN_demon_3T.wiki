@@ -50,7 +50,7 @@ https://aibolem.github.io/NdRAdugARP_Audio/1/calculator-colorcode.htm
 
 ### E6 E12 E-24 резисторы таблица резисторов калькулятор таблиц полоса полоса полоса полоса расчет ряда цветовой код цвет черный коричневый красный оранжевый желтый Ом DIN
 
-![image](https://github.com/user-attachments/assets/f223315c-7663-4d09-a8b8-d708ec413390)
+![image](https://github.com/user-attachments/assets/833dd098-8547-445c-9d9e-9435938e9ac2)
 
 
 # Расчет номиналов резисторов - 5 цветных полос
