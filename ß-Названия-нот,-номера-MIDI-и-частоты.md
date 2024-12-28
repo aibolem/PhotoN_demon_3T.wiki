@@ -44,4 +44,12 @@ n o   = log 2 (f n /440 Гц) и n c   = 1200*log 2 (f n /440 Гц).
 ![image](https://github.com/aibolem/PhotoN_demon_3T/assets/102619282/227a1344-bd2e-4b2e-83ab-a8fea5316eb0)
 
 
+![image](https://github.com/user-attachments/assets/bb3cd729-fa8c-4f92-bfc7-082749b46c80)
+
+https://medium.com/@hackmancoltaire/adventures-in-piano-building-c3fe5fa0b56b
+
+![image](https://github.com/user-attachments/assets/07d666e5-fb1e-4293-86b1-fb8601b94d7f)
+
+
+
 BклÅд Bесценoн [i©lAudЭ€❣мАн🕉]
