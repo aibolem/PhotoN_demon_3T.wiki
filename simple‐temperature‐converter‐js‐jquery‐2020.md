@@ -1,6 +1,8 @@
 [Welcome to the simple-temperature-converter-js-jquery-2020 wiki!
 ](https://github.com/composarc/simple-temperature-converter-js-jquery-2020/wiki/)
 
+Color temperature is conventionally expressed in kelvins, using the symbol K, a unit for absolute temperature. Color temperatures over 5000 K are called "cool colors" (bluish), while lower color temperatures (2700–3000 K) are called "warm colors" (yellowish).
+
 js  : https://composarc.github.io/simple-temperature-converter-js-jquery-2020/Temperature%20Converter%20-%20JavaScript/home.html
 
 
