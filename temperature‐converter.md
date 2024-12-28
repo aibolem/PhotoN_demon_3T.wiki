@@ -4,4 +4,4 @@
 
 https://barionleg.github.io/temperature-converter/
 
-![image](https://github.com/user-attachments/assets/1ccb5512-1c65-4429-b16e-ea42a93d08cf)
+![image](https://github.com/user-attachments/assets/1721380f-e507-4cac-8a58-0af74b0e5134)
