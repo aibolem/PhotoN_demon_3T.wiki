@@ -49,6 +49,19 @@ NEXT ABOUT COLOR 1 SPECTRUM: https://aibolem.github.io/PhotoN_demon_3T/rgbakelvi
 
 ![image](https://github.com/aibolem/PhotoN_demon_3T/assets/102619282/369145d4-7904-4fb9-bc9d-5bd667c55cab)
 
+https://en.wikipedia.org/wiki/CIE_1931_color_space
+
+# Поправки Джадда и Воса для 2° CMF
+
+![image](https://github.com/user-attachments/assets/3798b7ad-ce28-46ee-92bb-695c27ec7c9e)
+
+
+![image](https://github.com/user-attachments/assets/9e257f1d-76f7-4efc-b969-a720ee8af6e7)
+
+![image](https://github.com/user-attachments/assets/f5f39baf-c944-4139-85c9-48d1b97e457b)
+
+Gamut of the CIE RGB primaries and location of primaries on the CIE 1931 xy chromaticity diagram
+
 # PhotoN_demon_3T progamm view
 
 ![image](https://github.com/aibolem/PhotoN_demon_3T/assets/102619282/cdac4301-f0f8-4faf-bf0d-bb2a98ace92d)
